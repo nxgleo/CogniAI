@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    // Versão do JavaScript e formato de módulos (ESM moderno para Node.js)
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+
+    // Pastas de entrada (código-fonte) e saída (código compilado)
+    "rootDir": "src",
+    "outDir": "dist",
+
+    // Verificação rigorosa de tipos (pega erros antes de rodar o programa)
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+
+    // Compatibilidade e ergonomia de desenvolvimento
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true
+  },
+  // Arquivos que o TypeScript deve analisar
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}

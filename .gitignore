@@ -1,0 +1,15 @@
+# Dependências instaladas pelo npm (pesadas e reconstruíveis via package.json)
+node_modules/
+
+# Arquivos de variáveis de ambiente com chaves secretas (NUNCA versionar)
+.env
+.env.local
+.env.*.local
+
+# Código JavaScript compilado pelo TypeScript
+dist/
+
+# Arquivos temporários e de log
+*.log
+.DS_Store
+Thumbs.db

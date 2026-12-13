@@ -1,0 +1,31 @@
+{
+  "name": "cogniai",
+  "version": "0.1.0",
+  "description": "CogniAI MVP - Assistente de regulação emocional e diário guiado baseado em TCC",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "keywords": [
+    "cogniai",
+    "tcc",
+    "ai",
+    "typescript",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
