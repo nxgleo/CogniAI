@@ -5,6 +5,10 @@ import "dotenv/config";
 interface EnvConfig {
   port: number;
   nodeEnv: string;
+  googleApiKey: string;
+  groqApiKey: string;
+  geminiModel: string;
+  groqGuardrailModel: string;
 }
 
 // Conversão e validação da porta do servidor
@@ -22,4 +26,8 @@ function parsePort(rawPort: string | undefined): number {
 export const env: EnvConfig = {
   port: parsePort(process.env.PORT),
   nodeEnv: process.env.NODE_ENV ?? "development",
+  googleApiKey: process.env.GOOGLE_GENERATIVE_AI_API_KEY ?? "",
+  groqApiKey: process.env.GROQ_API_KEY ?? "",
+  geminiModel: process.env.GEMINI_MODEL ?? "gemini-3.5-flash-lite",
+  groqGuardrailModel: process.env.GROQ_GUARDRAIL_MODEL ?? "openai/gpt-oss-safeguard-20b",
 };
