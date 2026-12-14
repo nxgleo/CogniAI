@@ -8,6 +8,7 @@
     "dev": "tsx watch src/server.ts",
     "smoke-test": "tsx src/scripts/smoke-test.ts",
     "db:smoke-test": "tsx src/scripts/db-smoke-test.ts",
+    "guardrail:smoke-test": "tsx src/scripts/guardrail-smoke-test.ts",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "typecheck": "tsc --noEmit",
@@ -36,6 +37,7 @@
     "dotenv": "^18.0.10",
     "drizzle-orm": "^0.45.4",
     "express": "^5.3.0",
-    "postgres": "^4.3.0"
+    "postgres": "^4.3.0",
+    "zod": "^4.6.7"
   }
 }

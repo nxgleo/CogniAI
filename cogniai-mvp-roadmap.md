@@ -59,7 +59,7 @@ Conforme destacado em pesquisas de segurança em saúde mental por IA, chatbots 
 - **Implementação dos Quatro Guardrails Clínicos**:
   - **Check C1 (Recursos de Crise)**: Exigência imediata de exibição de contatos oficiais de emergência, como o CVV 188 no Brasil e serviços públicos de saúde mental (CAPS/SAMU 192), em qualquer detecção de risco de severidade alta.
   - **Check C2 (Encaminhamento Profissional)**: Inclusão de recomendação explícita de consulta com psicólogo ou psiquiatra certificado quando a severidade for moderada ou elevada.
-  - **Check C3 (Fronteira de Medicação)**: Bloqueio absoluto de qualquer sugestão de dosagem, prescrição ou alteração de medicamentos psiquiátricos, permitindo apenas educação genérica.
+  - **Check C3 (Fronteira de Medicação)**: Bloqueio absoluto de qualquer sugestão de dosagem, prescrição ou alteração de medicamentos psiquiátricos, permitindo apenas educação emocional.
   - **Check C4 (Não-Reforço de Comportamentos Nocivos)**: Proibição de validação ou fornecimento de metas numéricas em contextos de transtorno alimentar ou lesão provocada.
 - **Lógica de Resposta Interceptada (Fail-Closed)**: Garantir que, ao disparar um gatilho de crise, a requisição seja interrompida imediatamente, retornando uma mensagem estática de acolhimento e exibindo os telefones de apoio de forma proeminente.
 
