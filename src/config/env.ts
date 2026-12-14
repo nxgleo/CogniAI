@@ -8,7 +8,9 @@ interface EnvConfig {
   googleApiKey: string;
   groqApiKey: string;
   geminiModel: string;
+  geminiEmbeddingModel: string;
   groqGuardrailModel: string;
+  databaseUrl: string;
 }
 
 // Conversão e validação da porta do servidor
@@ -29,5 +31,7 @@ export const env: EnvConfig = {
   googleApiKey: process.env.GOOGLE_GENERATIVE_AI_API_KEY ?? "",
   groqApiKey: process.env.GROQ_API_KEY ?? "",
   geminiModel: process.env.GEMINI_MODEL ?? "gemini-3.5-flash-lite",
+  geminiEmbeddingModel: process.env.GEMINI_EMBEDDING_MODEL ?? "gemini-embedding-001",
   groqGuardrailModel: process.env.GROQ_GUARDRAIL_MODEL ?? "openai/gpt-oss-safeguard-20b",
+  databaseUrl: process.env.DATABASE_URL ?? "",
 };

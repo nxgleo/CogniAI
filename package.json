@@ -7,6 +7,9 @@
   "scripts": {
     "dev": "tsx watch src/server.ts",
     "smoke-test": "tsx src/scripts/smoke-test.ts",
+    "db:smoke-test": "tsx src/scripts/db-smoke-test.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
     "typecheck": "tsc --noEmit",
     "build": "tsc",
     "start": "node dist/server.js"
@@ -22,6 +25,7 @@
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
+    "drizzle-kit": "^0.31.11",
     "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   },
@@ -30,6 +34,8 @@
     "@ai-sdk/openai-compatible": "^3.0.105",
     "ai": "^7.1.5",
     "dotenv": "^18.0.10",
-    "express": "^5.3.0"
+    "drizzle-orm": "^0.45.4",
+    "express": "^5.3.0",
+    "postgres": "^4.3.0"
   }
 }

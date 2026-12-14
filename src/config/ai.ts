@@ -23,6 +23,15 @@ export function getChatModel() {
   return google(env.geminiModel);
 }
 
+// Criação da instância do modelo de embeddings (Google Gemini)
+export function getEmbeddingModel() {
+  const google = createGoogleGenerativeAI({
+    apiKey: requireApiKey(env.googleApiKey, "GOOGLE_GENERATIVE_AI_API_KEY"),
+  });
+
+  return google.embeddingModel(env.geminiEmbeddingModel);
+}
+
 // Criação da instância do modelo de segurança (GroqCloud)
 export function getGuardrailModel() {
   const groq = createOpenAICompatible({
